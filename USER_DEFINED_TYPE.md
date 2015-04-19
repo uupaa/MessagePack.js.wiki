@@ -6,8 +6,8 @@ MessagePack#encode と MessagePack#decode で変換できるようにする仕�
 例として Foo クラスに toJSON, pack, unpack を追加してみましょう。
 
 ```js
-    function Foo(a,   // @arg UINT32 = 0
-                 b) { // @arg UINT32 = 0
+    function Foo(a,   // @arg UINT8 = 0
+                 b) { // @arg UINT8 = 0
         this._a = a || 0;
         this._b = b || 0;
     }
@@ -57,8 +57,8 @@ MessagePack#encode と MessagePack#decode で変換できるようにする仕�
 
 
         // 2. 効率を求めるなら自前でバイナリデータからインスタンスを復元してもよいでしょう
-        var a = source[0];
-        var b = source[1];
+        var a = source[0]; // UINT8
+        var b = source[1]; // UINT8
         return new Foo(a, b);
     };
     ```
