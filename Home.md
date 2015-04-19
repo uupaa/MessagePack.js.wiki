@@ -62,7 +62,7 @@ MessagePack が元々サポートしている型(Native support types)と、ユ�
 | undefined    | Native (as nil)                |
 | null         | Native (as nil)                |
 | Boolean      | Native                         |
-| Number       | Native (as INT/UINT)           |
+| Number       | Native (as INT/UINT/FLOAT/DOUBLE)           |
 | String       | Native                         |
 | Array        | Native (as Array)              |
 | Object       | Native (as Map)                |
