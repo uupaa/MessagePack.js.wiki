@@ -1,4 +1,4 @@
-## MessagePack API
+## API
 
 ```js
 var MessagePack = {
