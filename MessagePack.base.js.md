@@ -1,4 +1,4 @@
-//{@messagepack
+```js
 (function(global) {
 "use strict";
 
@@ -443,7 +443,7 @@ function $keys(obj, str) { return global["Valid"] ? global["Valid"].keys(obj, st
 if (typeof module !== "undefined") {
     module["exports"] = MessagePack;
 }
-(global["Codec_"] || global["Codec"])["MessagePack"] = MessagePack;
+global["MessagePack" in global ? "MessagePack_" : "MessagePack"] = MessagePack; // switch module. http://git.io/Minify
 
 })((this || 0).self || global); // WebModule idiom. http://git.io/WebModule
-//}@messagepack
+```
