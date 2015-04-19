@@ -88,10 +88,13 @@ function MessagePack_decode(source,    // @arg Uint8Array - source
 
 - askey は `{ key: value }` の key に作用する最適化オプションです。
     - エンコード時に askey = true を指定した場合は、デコード時も askey = true を指定してください。
+
 - ascii は String型に作用する最適化オプションです。
     - エンコード時に ascii = true を指定した場合は、デコード時も ascii = true を指定してください。
+
 - copy は、TYPE_BIN で Uint8Array の実体のコピーを作成する(新たにmalloc)場合に true にします。
     - false を指定すると、コピーを作成せず、new Uint8Array(source.subaraay(...)) により作成されたビューを返します。
+
 - unpack は MessagePack の仕様ではエラーになる型をサポートするための仕組みです。
     - [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)を参照してください。
 
