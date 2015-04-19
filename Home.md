@@ -51,9 +51,7 @@ MessagePack.js は [MessagePack][] の JavaScript 実装です。
 [msgpack.js]: https://github.com/uupaa/msgpack.js
 [ADVANCED_OPTIMIZATIONS]: https://developers.google.com/closure/compiler/docs/compilation_levels
 
-
-## MessagePack の仕様に対する機能拡張
-### USER_DEFINED_TYPE
+## USER_DEFINED_TYPE
 
 MessagePack#encode の [options.pack](./USER_DEFINED_TYPE) と MessagePack#decode の [options.unpack](./USER_DEFINED_TYPE) に関数を指定することで、ユーザが独自に定義した型やクラスをエンコード/デコードできます。  
 
