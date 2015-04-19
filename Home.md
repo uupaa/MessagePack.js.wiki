@@ -42,7 +42,7 @@ MessagePack.js は [MessagePack][] の JavaScript 実装です。
 | UNICODE Surrogate Pairs           | YES                | NO                |
 | [ADVANCED_OPTIMIZATIONS][]        | YES                | NO                |
 | Encode and Decode Speed           | Quickly            | Slowly            |
-| [USER_EXT_TYPE](#user_ext_type)   | YES                | NO                |
+| [USER_DEFINED_TYPE](#user_defined_type)   | YES                | NO                |
 
 
 [MessagePack]: http://msgpack.org/
@@ -52,10 +52,10 @@ MessagePack.js は [MessagePack][] の JavaScript 実装です。
 [ADVANCED_OPTIMIZATIONS]: https://developers.google.com/closure/compiler/docs/compilation_levels
 
 
-## 拡張仕様
-### USER_EXT_TYPE
+## MessagePack の仕様に対する機能拡張
+### USER_DEFINED_TYPE
 
-MessagePack#encode の [options.pack](./USER_EXT_TYPE) と MessagePack#decode の [options.unpack](./USER_EXT_TYPE) に関数を指定することで、ユーザが独自に定義した型を処理できます。  
+MessagePack#encode の [options.pack](./USER_DEFINED_TYPE) と MessagePack#decode の [options.unpack](./USER_DEFINED_TYPE) に関数を指定することで、ユーザが独自に定義した型を処理できます。  
 この機能により、MessagePack が直接的にサポートしていない型であってもエンコードとデコードが可能になります。
 
 
