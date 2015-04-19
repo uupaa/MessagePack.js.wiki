@@ -1,3 +1,3 @@
 - [Home](./Home)
     - [API](./MessagePack)
-    - [USER_EXT_TYPE](./USER_EXT_TYPE)
+    - [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)
