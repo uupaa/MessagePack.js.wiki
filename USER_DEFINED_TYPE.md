@@ -7,30 +7,35 @@ MessagePack#encode と MessagePack#decode で変換できるようにする仕�
 
 ```js
     function Foo(a, b) {
-        this._a = a;
-        this._b = b;
+        this._a = a || 0;
+        this._b = b || 0;
     }
 ```
 
 1. Foo#toJSON 関数を実装してください
 
     ```js
+    // Foo.toJSON では Foo インスタンスの内容を
+    // MessagePack がネイティブにサポートしている型(Map, Number)を使ってエンコードします
     Foo.prototype.toJSON = function() {
-        return { a: this._a, b: this._b };
+        return {
+            a: this._a,
+            b: this._b
+        };
     };
     ```
 
 2. Foo.pack 関数を実装してください。  
-   Foo.pack 関数では source で受け取った Foo クラスのインスタンスを、バイナリデータに変換してください。
+   Foo.pack 関数で source で受け取った Foo クラスのインスタンスをバイナリデータに変換します。
 
     ```js
     Foo.pack = function(source) { // @arg Any (Foo class instance)
                                   // @ret Uint8Array
-        // 先ほど実装した toJSON と MessagePack.encode を使います
-        return MessagePack.encode(source.toJSON());
+        // 1. 先ほど実装した Foo#toJSON と MessagePack.encode を使うと簡単です
+        return MessagePack.encode( source.toJSON() );
 
 
-        // または自前でバイナリデータ化してもよいでしょう
+        // 2. 効率を求めるなら自前でバイナリデータ化してもよいでしょう
         var result = new Uint8Array(2);
         result[0] = source._a;
         result[1] = source._b;
@@ -44,12 +49,13 @@ MessagePack#encode と MessagePack#decode で変換できるようにする仕�
     ```js
     Foo.unpack = function(source) { // @arg Uint8Array
                                     // @ret Any
-        // MessagePack.decode を使いバイナリデータからインスタンスの復元に必要なデータを取り出します
+        // 1. MessagePack.decode を使い
+        //    バイナリデータからインスタンスの復元に必要なデータを取り出します
         var json = MessagePack.decode(source);
         return new Foo(json.a, json.b);
 
 
-        // または自前でバイナリデータからインスタンスを復元してもよいでしょう
+        // 2. 効率を求めるなら自前でバイナリデータからインスタンスを復元してもよいでしょう
         var a = source[0];
         var b = source[1];
         return new Foo(a, b);
