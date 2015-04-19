@@ -1,33 +1,61 @@
-MessagePack.js は [MessagePack](http://msgpack.org/) の JavaScript 実装です。
+MessagePack.js は [MessagePack][] の JavaScript 実装です。
 
-## MessagePack spec
+以下の機能を実装しています。
 
-最新の MessagePack の仕様に追従しています
+|                                   | [MessagePack.js][] | [msgpack.js][]    |
+|-----------------------------------|--------------------| ------------------|
+| MessagePack spec                  | Ver 2013           | Ver 2010          |
+| FIX_INT                           | YES                | YES               |
+| INT8                              | YES                | YES               |
+| INT16                             | YES                | YES               |
+| INT32                             | YES                | YES               |
+| INT64                             | YES                | YES               |
+| FIX_UINT                          | YES                | YES               |
+| UINT8                             | YES                | YES               |
+| UINT16                            | YES                | YES               |
+| UINT32                            | YES                | YES               |
+| UINT64                            | YES                | YES               |
+| nil (as Null)                     | YES                | YES               |
+| Boolean                           | YES                | YES               |
+| Infinity                          | YES                | YES               |
+| FIX_MAP                           | YES                | YES               |
+| MAP32                             | YES                | YES               |
+| MAP64                             | YES                | YES               |
+| FIX_ARRAY                         | YES                | YES               |
+| ARRAY32                           | YES                | YES               |
+| ARRAY64                           | YES                | YES               |
+| FIX_STR                           | YES                | YES               |
+| STR8                              | YES                | NO                |
+| STR16                             | YES                | YES               |
+| STR32                             | YES                | YES               |
+| BIN8 (as Uint8Array)              | YES                | NO                |
+| BIN16 (as Uint8Array)             | YES                | NO                |
+| BIN32 (as Uint8Array)             | YES                | NO                |
+| FIX_EXT                           | YES                | NO                |
+| EXT8                              | YES                | NO                |
+| EXT16                             | YES                | NO                |
+| EXT32                             | YES                | NO                |
+| run on Browser                    | YES                | YES               |
+| run on WebWorkers                 | YES                | NO                |
+| run on Node.js                    | YES                | NO                |
+| run on node-webkit                | YES                | NO                |
+| UNICODE Surrogate Pairs           | YES                | NO                |
+| [ADVANCED_OPTIMIZATIONS][]        | YES                | NO                |
+| Encode and Decode Speed           | Quickly            | Slowly            |
+| [USER_EXT_TYPE](#user_ext_type)   | YES                | NO                |
 
-|                               | msgpack.js        | Codec.MessagePack        |
-|-------------------------------|-------------------|--------------------------|
-| MessagePack spec version      | 2010              | 2013                     |
-| FIX_INT, INT8 - INT64         | YES               | YES                      |
-| FIX_UINT, UINT8 - UINT64      | YES               | YES                      |
-| Null(nil), Boolean, Infinity  | YES               | YES                      |
-| FIX_MAP, MAP32, MAP64         | YES               | YES                      |
-| FIX_ARRAY, ARRAY64, ARRAY64   | YES               | YES                      |
-| FIX_STR, STR8 - STR32         | YES<br /> (except STR8) | YES                      |
-| BIN8 - BIN32                  | NO                | YES<br /> (BIN as Uint8Array)  |
-| FIX_EXT, EXT8 - EXT32         | NO                | YES                      |
-| user defined EXT type handler<br />options.pack, unpack | NO                | YES                      |
-| run on Browser                | YES               | YES                      |
-| run on WebWorkers             | NO                | YES                      |
-| run on Node.js                | NO                | YES                      |
-| run on node-webkit            | NO                | YES                      |
-| UNICODE Surrogate Pairs       | NO                | YES                      |
-| Closure Compiler <br />ADVANCED_OPTIMIZATIONS compat | NO | YES              |
-| Encode and Decode Speed       | Slowly            | Quickly                  |
+
+[MessagePack]: http://msgpack.org/
+[MessagePack.js]: ./Home
+[msgpack.js]: https://github.com/uupaa/msgpack.js
+[ADVANCED_OPTIMIZATIONS]: https://developers.google.com/closure/compiler/docs/compilation_levels
+
 
 ## 拡張仕様
-### ユーザ定義型
+### USER_EXT_TYPE
 
 MessagePack#encode の options.pack と MessagePack#decode の options.unpack に関数を指定することで、ユーザが独自に定義した型を処理できます。  
 この機能により、MessagePack が直接的にサポートしていない型であってもエンコードとデコードが可能になります。
+
 
 
