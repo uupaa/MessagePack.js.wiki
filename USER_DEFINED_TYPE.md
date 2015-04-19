@@ -1,4 +1,4 @@
-ユーザ定義型(USER_DEFINED_TYPE)は、ユーザが独自に定義した型やクラスのインスタンスを、
+ユーザ定義型(USER_DEFINED_TYPE)は、ユーザが独自に定義した型/クラスを、
 MessagePack#encode と MessagePack#decode で変換できるようにする仕組みです。
 
 この機能を使うためには、以下の手順に従い toJSON, pack, unpack 関数をあなたの定義したクラスに実装してください。
