@@ -55,7 +55,7 @@ MessagePack.js は [MessagePack][] の JavaScript 実装です。
 ## 拡張仕様
 ### USER_EXT_TYPE
 
-MessagePack#encode の options.pack と MessagePack#decode の options.unpack に関数を指定することで、ユーザが独自に定義した型を処理できます。  
+MessagePack#encode の [options.pack](./USER_EXT_TYPE) と MessagePack#decode の [options.unpack](./USER_EXT_TYPE) に関数を指定することで、ユーザが独自に定義した型を処理できます。  
 この機能により、MessagePack が直接的にサポートしていない型であってもエンコードとデコードが可能になります。
 
 
