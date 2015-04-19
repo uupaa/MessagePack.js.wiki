@@ -1,21 +1,18 @@
-
-# USER_DEFINED_TYPE
-
 ユーザ定義型(USER_DEFINED_TYPE)は、ユーザが独自に定義した型やクラスのインスタンスを、
-MessagePack で変換できるようにする仕組みです。
+MessagePack#encode と MessagePack#decode で変換できるようにする仕組みです。
 
-以下の手順に従い、toJSON, pack, unpack 関数を実装してください。
+この機能を使うためには、以下の手順に従い toJSON, pack, unpack 関数をあなたの定義したクラスに実装してください。
 
-1. 例として Foo クラスを実装します
+例として Foo クラスに toJSON, pack, unpack を追加してみましょう。
 
-    ```js
+```js
     function Foo(a, b) {
         this._a = a;
         this._b = b;
     }
-    ```
+```
 
-2. Foo#toJSON 関数を実装してください
+1. Foo#toJSON 関数を実装してください
 
     ```js
     Foo.prototype.toJSON = function() {
@@ -23,7 +20,7 @@ MessagePack で変換できるようにする仕組みです。
     };
     ```
 
-3. Foo.pack 関数を実装してください。  
+2. Foo.pack 関数を実装してください。  
    Foo.pack 関数では source で受け取った Foo クラスのインスタンスを、バイナリデータに変換してください。
 
     ```js
@@ -41,7 +38,7 @@ MessagePack で変換できるようにする仕組みです。
     };
     ```
 
-4. Foo.unpack 関数を実装してください。  
+3. Foo.unpack 関数を実装してください。  
    Foo.unpack 関数はバイナリデータから、Foo クラスのインスタンスを復元し返してください。
 
     ```js
