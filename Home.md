@@ -4,7 +4,7 @@ MessagePack.js は [MessagePack][] の JavaScript 実装です。
 
 |                                   | [MessagePack.js][] | [msgpack.js][]    |
 |-----------------------------------|--------------------| ------------------|
-| MessagePack spec                  | Ver 2013           | Ver 2010          |
+| [MessagePack spec][]              | Ver 2013           | Ver 2010          |
 | FIX_INT                           | YES                | YES               |
 | INT8                              | YES                | YES               |
 | INT16                             | YES                | YES               |
@@ -47,6 +47,7 @@ MessagePack.js は [MessagePack][] の JavaScript 実装です。
 
 [MessagePack]: http://msgpack.org/
 [MessagePack.js]: ./Home
+[MessagePack spec]: https://github.com/msgpack/msgpack/blob/master/spec.md
 [msgpack.js]: https://github.com/uupaa/msgpack.js
 [ADVANCED_OPTIMIZATIONS]: https://developers.google.com/closure/compiler/docs/compilation_levels
 
