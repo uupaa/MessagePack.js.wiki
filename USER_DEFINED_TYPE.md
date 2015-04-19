@@ -6,7 +6,8 @@ MessagePack#encode と MessagePack#decode で変換できるようにする仕�
 例として Foo クラスに toJSON, pack, unpack を追加してみましょう。
 
 ```js
-    function Foo(a, b) {
+    function Foo(a,   // @arg UINT32 = 0
+                 b) { // @arg UINT32 = 0
         this._a = a || 0;
         this._b = b || 0;
     }
