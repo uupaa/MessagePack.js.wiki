@@ -1,5 +1,11 @@
 ## API
 
+MessagePack オブジェクトは WebModule 名前空間に配置されています。  
+利用時は `window.WebModule.MessagePack.xxx` と記述してください。
+
+
+
+
 ```js
 var MessagePack = {
     "encode": MessagePack_encode, // MessagePack.encode(source:Any, options:Object = {}):Uint8Array
@@ -97,4 +103,3 @@ function MessagePack_decode(source,    // @arg Uint8Array - source
 
 - unpack は MessagePack の仕様ではエラーになる型をサポートするための仕組みです。
     - [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)を参照してください。
-
