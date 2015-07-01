@@ -1,6 +1,6 @@
 このエントリでは、MessagePack.endoce に指定可能なオプションについて説明します。 
 
-MessagePack.encode には以下のオプションを指定できます。
+[MessagePack.encode(source:Any, options = {}):Uint8Array](./MessagePack#messagepackencode) には以下のオプションを指定できます。
 
 | Keyword:Type = default        |                    |
 |-------------------------------|--------------------|
