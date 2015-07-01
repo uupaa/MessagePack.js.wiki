@@ -1,11 +1,11 @@
-SupportTypes
+
 
 |                                   | [MessagePack.js][]        | [msgpack.js][]    |
 |-----------------------------------|---------------------------|-------------------|
 | undefined (as nil)                | ✅                         | ✅                 |
 | null (as nil)                     | ✅                         | ✅                 |
 | Boolean                           | ✅                         | ✅                 |
-| Number                            |                           |                   |
+| Number                            | ✅                         | ✅                 |
 | + FIX_INT                         | ✅                         | ✅                 |
 | + INT8                            | ✅                         | ✅                 |
 | + INT16                           | ✅                         | ✅                 |
@@ -17,20 +17,20 @@ SupportTypes
 | + UINT32                          | ✅                         | ✅                 |
 | + UINT64                          | ✅                         | ✅                 |
 | + Infinity                        | ✅                         | ✅                 |
-| String                            |                           |                   |
+| String                            | ✅                         | ✅                 |
 | + FIX_STR                         | ✅                         | ✅                 |
 | + STR8                            | ✅                         |                   |
 | + STR16                           | ✅                         | ✅                 |
 | + STR32                           | ✅                         | ✅                 |
-| Array                             |                           |                   |
+| Array                             | ✅                         | ✅                 |
 | + FIX_ARRAY                       | ✅                         | ✅                 |
 | + ARRAY32                         | ✅                         | ✅                 |
 | + ARRAY64                         | ✅                         | ✅                 |
-| Object                            |                           |                   |
+| Object                            | ✅                         | ✅                 |
 | + FIX_MAP                         | ✅                         | ✅                 |
 | + MAP32                           | ✅                         | ✅                 |
 | + MAP64                           | ✅                         | ✅                 |
-| Uint8Array                        |                           |                   |
+| Uint8Array                        | ✅                         |                   |
 | + BIN8                            | ✅                         |                   |
 | + BIN16                           | ✅                         |                   |
 | + BIN32                           | ✅                         |                   |
@@ -43,11 +43,9 @@ SupportTypes
 | Float64Array                      | ✅  (USER_EXT_TYPE)        |                   |
 | ArrayBuffer                       | ✅  (USER_EXT_TYPE)        |                   |
 | Date                              | ✅  (USER_EXT_TYPE)        |                   |
-| Other type                        |                           |                   |
+| Other type                        | ✅                         |                   |
 | + FIX_EXT                         | ✅  (USER_EXT_TYPE)        |                   |
 | + EXT8                            | ✅  (USER_EXT_TYPE)        |                   |
 | + EXT16                           | ✅  (USER_EXT_TYPE)        |                   |
 | + EXT32                           | ✅  (USER_EXT_TYPE)        |                   |
-
-
 
