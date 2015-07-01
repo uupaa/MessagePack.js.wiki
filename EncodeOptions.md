@@ -2,28 +2,28 @@
 
 MessagePack.encode には以下のオプションを指定できます。
 
-
-| keyword                       |                    |
+| Keyword:Type = default        |                    |
 |-------------------------------|--------------------|
-| askey:Boolean = false | 条件付きでObjectの変換処理を高速化します |
-| ascii:Boolean = false | 条件付きでStringの変換処理を高速化します |
-| buffer:Uint8Array = null | 内部で使用するバッファを指定します |
-| pack:Function = null | USER_DEFINED_TYPE で使用する関数を指定します |
+| askey:Boolean = false         | 条件付きでObjectの変換処理を高速化します |
+| ascii:Boolean = false         | 条件付きでStringの変換処理を高速化します |
+| buffer:Uint8Array = null      | 内部で使用するバッファサイズを指定します |
+| pack:Function = null          | USER_DEFINED_TYPE で使用する関数を指定します |
 
-- askey は Object型の `{ key: value }` の key 部分の変換処理に作用する最適化オプションです。
-    - 全ての key の長さが 32byte 未満で、全ての文字が ASCII で出来ている場合に askey = true を指定できます
-    - true を指定すると Object の変換処理が速くなります
-    - key が 32byte 以上あったり、非ASCII文字でできている場合は true を指定してはいけません。復元できないデータが生成されてしまいます。
+## エンコードを高速化するオプション
 
-- ascii は String型に作用する最適化オプションです。
-    - 全ての String が 32byte 未満で、ASCII で出来ている場合に ascii = true を指定できます
-    - true を指定すると String の変換処理が速くなります
-    - 1つの String の長さが 32byte 以上あったり、非ASCII文字でできている場合は true を指定してはいけません。復元できないデータが生成されてしまいます。
+- askey は FIX_MAP, MAP16, MAP32 型に作用する最適化オプションです
+    - MAP の key を FIX_STR としてエンコードします
+    - MAP の key が全て 31byte 以下で、 ASCII の場合に true にできます
+    - このオプションは常に指定できるわけではありません。誤って true を指定すると復元できないデータが生成されます
 
-- buffer には MessagePack.encode 関数の内部で利用するバッファサイズを指定します。
-    - デフォルトでは new Uint8Array(1024 * 4) を使用します。
-    - 処理の途中にバッファサイズが不足した場合は自動的に拡張が行われます。
-    - 扱うデータが大きい事が分かっている場合は、予め大きなバッファを指定してください。
+- ascii は FIX_STR, STR8, STR16, STR32 型に作用する最適化オプションです
+    - STR8, STR16, STR32 を FIX_STR としてエンコードします
+    - STR が 31byte 以下で、ASCII の場合に true にできます
+    - このオプションは常に指定できるわけではありません。誤って true を指定すると復元できないデータが生成されます
 
-- pack は MessagePack の仕様ではエラーになってしまう型をサポートするための仕組みです。
+- buffer は内部バッファに作用する最適化するオプションです
+    - 内部バッファが不足すると自動拡張が行われますが、このオプションを使うことで予め十分な大きさを確保できます
+    - デフォルトは 1024 * 4 です。 `new Uint8Array(1024 * 4)`
+
+- pack は、ユーザが定義した型をサポートするための仕組みです。
     - [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)を参照してください。
