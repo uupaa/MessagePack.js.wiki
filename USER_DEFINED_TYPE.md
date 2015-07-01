@@ -1,6 +1,42 @@
 ユーザ定義型(USER_DEFINED_TYPE)は、ユーザが独自に定義した型/クラスを、
 MessagePack#encode と MessagePack#decode で変換できるようにする仕組みです。
 
+
+## USER_DEFINED_TYPE
+
+MessagePack#encode の [options.pack](./USER_DEFINED_TYPE) と MessagePack#decode の [options.unpack](./USER_DEFINED_TYPE) に関数を指定することで、ユーザが独自に定義した型やクラスをエンコード/デコードできます。  
+
+MessagePack が元々サポートしている型(Native support types)と、ユーザ定義型(USER_DEFINED_TYPE)を併用すると、以下のように多様な型をサポートできます。
+
+| Types        |                                |
+|--------------|--------------------------------|
+| undefined    | Native (as nil)                |
+| null         | Native (as nil)                |
+| Boolean      | Native                         |
+| Number       | Native (as int/float)          |
+| String       | Native                         |
+| Array        | Native (as Array)              |
+| Object       | Native (as Map)                |
+| Uint8Array   | Native (as BIN)                |
+| Date         | USER_EXT_TYPE                  |
+| Uint16Array  | USER_EXT_TYPE                  |
+| Uint32Array  | USER_EXT_TYPE                  |
+| Int8Array    | USER_EXT_TYPE                  |
+| Int16Array   | USER_EXT_TYPE                  |
+| Int32Array   | USER_EXT_TYPE                  |
+| Float32Array | USER_EXT_TYPE                  |
+| Float64Array | USER_EXT_TYPE                  |
+| ArrayBuffer  | USER_EXT_TYPE                  |
+| other type   | USER_EXT_TYPE                  |
+
+
+
+
+
+
+
+
+
 この機能を使うためには、以下の手順に従い toJSON, pack, unpack 関数をあなたの定義したクラスに実装してください。
 
 例として Foo クラスに toJSON, pack, unpack を追加してみましょう。
