@@ -1,47 +1,69 @@
 MessagePack.js is [MessagePack][] implementation.
 
-It implements the following functions.
+## SupportTypes
+
+|                                   | [MessagePack.js][]        | [msgpack.js][]    |
+|-----------------------------------|---------------------------|-------------------|
+| undefined (as nil)                | ✅                         | ✅                 |
+| null (as nil)                     | ✅                         | ✅                 |
+| Boolean                           | ✅                         | ✅                 |
+| Number                            | ✅                         | ✅                 |
+| + FIX_INT                         | ✅                         | ✅                 |
+| + INT8                            | ✅                         | ✅                 |
+| + INT16                           | ✅                         | ✅                 |
+| + INT32                           | ✅                         | ✅                 |
+| + INT64                           | ✅                         | ✅                 |
+| + FIX_UINT                        | ✅                         | ✅                 |
+| + UINT8                           | ✅                         | ✅                 |
+| + UINT16                          | ✅                         | ✅                 |
+| + UINT32                          | ✅                         | ✅                 |
+| + UINT64                          | ✅                         | ✅                 |
+| + Infinity                        | ✅                         | ✅                 |
+| String                            | ✅                         | ✅                 |
+| + FIX_STR                         | ✅                         | ✅                 |
+| + STR8                            | ✅                         |                   |
+| + STR16                           | ✅                         | ✅                 |
+| + STR32                           | ✅                         | ✅                 |
+| Array                             | ✅                         | ✅                 |
+| + FIX_ARRAY                       | ✅                         | ✅                 |
+| + ARRAY32                         | ✅                         | ✅                 |
+| + ARRAY64                         | ✅                         | ✅                 |
+| Object                            | ✅                         | ✅                 |
+| + FIX_MAP                         | ✅                         | ✅                 |
+| + MAP32                           | ✅                         | ✅                 |
+| + MAP64                           | ✅                         | ✅                 |
+| Uint8Array                        | ✅                         |                   |
+| + BIN8                            | ✅                         |                   |
+| + BIN16                           | ✅                         |                   |
+| + BIN32                           | ✅                         |                   |
+| Uint16Array                       | ✅  (USER_EXT_TYPE)        |                   |
+| Uint32Array                       | ✅  (USER_EXT_TYPE)        |                   |
+| Int8Array                         | ✅  (USER_EXT_TYPE)        |                   |
+| Int16Array                        | ✅  (USER_EXT_TYPE)        |                   |
+| Int32Array                        | ✅  (USER_EXT_TYPE)        |                   |
+| Float32Array                      | ✅  (USER_EXT_TYPE)        |                   |
+| Float64Array                      | ✅  (USER_EXT_TYPE)        |                   |
+| ArrayBuffer                       | ✅  (USER_EXT_TYPE)        |                   |
+| Date                              | ✅  (USER_EXT_TYPE)        |                   |
+| Other type                        | ✅                         |                   |
+| + FIX_EXT                         | ✅  (USER_EXT_TYPE)        |                   |
+| + EXT8                            | ✅  (USER_EXT_TYPE)        |                   |
+| + EXT16                           | ✅  (USER_EXT_TYPE)        |                   |
+| + EXT32                           | ✅  (USER_EXT_TYPE)        |                   |
+
+
+## SupportFunctions
 
 |                                   | [MessagePack.js][] | [msgpack.js][]    |
 |-----------------------------------|--------------------| ------------------|
-| [MessagePack spec][]              | 2013 Spec          | 2010 Spec         |
-| FIX_INT                           | ✅                 | ✅               |
-| INT8                              | ✅                 | ✅               |
-| INT16                             | ✅                 | ✅               |
-| INT32                             | ✅                 | ✅               |
-| INT64                             | ✅                | ✅               |
-| FIX_UINT                          | ✅                | ✅               |
-| UINT8                             | ✅                | ✅               |
-| UINT16                            | ✅                | ✅               |
-| UINT32                            | ✅                | ✅               |
-| UINT64                            | ✅                | ✅               |
-| nil (as Null)                     | ✅                | ✅               |
-| Boolean                           | ✅                | ✅               |
-| Infinity                          | ✅                | ✅               |
-| FIX_MAP                           | ✅                | ✅               |
-| MAP32                             | ✅                | ✅               |
-| MAP64                             | ✅                | ✅               |
-| FIX_ARRAY                         | ✅                | ✅               |
-| ARRAY32                           | ✅                | ✅               |
-| ARRAY64                           | ✅                | ✅               |
-| FIX_STR                           | ✅                | ✅               |
-| STR8                              | ✅                |                  |
-| STR16                             | ✅                | ✅               |
-| STR32                             | ✅                | ✅               |
-| BIN8 (as Uint8Array)              | ✅                |                  |
-| BIN16 (as Uint8Array)             | ✅                |                  |
-| BIN32 (as Uint8Array)             | ✅                |                  |
-| FIX_EXT                           | ✅                |                  |
-| EXT8                              | ✅                |                   |
-| EXT16                             | ✅                |                   |
-| EXT32                             | ✅                |                   |
-| run on Browser                    | ✅                | ✅               |
-| run on WebWorkers                 | ✅                |                   |
-| run on Node.js                    | ✅                |                   |
-| run on NW.js                      | ✅                |                   |
-| UNICODE Surrogate Pairs           | ✅                |                   |
-| [ADVANCED_OPTIMIZATIONS][]        | ✅                |                   |
-| Encode and Decode speed           | 😃                | 😧                |
+| [MessagePack Spec][]              | 2013               | 2010              |
+| run on Browser                    | ✅                  | ✅                 |
+| run on WebWorkers                 | ✅                  |                   |
+| run on Node.js                    | ✅                  |                   |
+| run on NW.js                      | ✅                  |                   |
+| UNICODE Surrogate Pairs           | ✅                  |                   |
+| [ADVANCED_OPTIMIZATIONS][]        | ✅                  |                   |
+| Encode and Decode speed           | 😃                 | 😧                |
 | [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)  | ✅                |                  |
 
 
@@ -50,3 +72,4 @@ It implements the following functions.
 [MessagePack spec]: https://github.com/msgpack/msgpack/blob/master/spec.md
 [msgpack.js]: https://github.com/uupaa/msgpack.js
 [ADVANCED_OPTIMIZATIONS]: https://developers.google.com/closure/compiler/docs/compilation_levels
+
