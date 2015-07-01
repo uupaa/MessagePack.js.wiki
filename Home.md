@@ -1,48 +1,48 @@
-MessagePack.js は [MessagePack][] の JavaScript 実装です。
+MessagePack.js is [MessagePack][] implementation.
 
-以下の機能を実装しています。
+It implements the following functions.
 
 |                                   | [MessagePack.js][] | [msgpack.js][]    |
 |-----------------------------------|--------------------| ------------------|
-| [MessagePack spec][]              | Ver 2013           | Ver 2010          |
-| FIX_INT                           | YES                | YES               |
-| INT8                              | YES                | YES               |
-| INT16                             | YES                | YES               |
-| INT32                             | YES                | YES               |
-| INT64                             | YES                | YES               |
-| FIX_UINT                          | YES                | YES               |
-| UINT8                             | YES                | YES               |
-| UINT16                            | YES                | YES               |
-| UINT32                            | YES                | YES               |
-| UINT64                            | YES                | YES               |
-| nil (as Null)                     | YES                | YES               |
-| Boolean                           | YES                | YES               |
-| Infinity                          | YES                | YES               |
-| FIX_MAP                           | YES                | YES               |
-| MAP32                             | YES                | YES               |
-| MAP64                             | YES                | YES               |
-| FIX_ARRAY                         | YES                | YES               |
-| ARRAY32                           | YES                | YES               |
-| ARRAY64                           | YES                | YES               |
-| FIX_STR                           | YES                | YES               |
-| STR8                              | YES                | NO                |
-| STR16                             | YES                | YES               |
-| STR32                             | YES                | YES               |
-| BIN8 (as Uint8Array)              | YES                | NO                |
-| BIN16 (as Uint8Array)             | YES                | NO                |
-| BIN32 (as Uint8Array)             | YES                | NO                |
-| FIX_EXT                           | YES                | NO                |
-| EXT8                              | YES                | NO                |
-| EXT16                             | YES                | NO                |
-| EXT32                             | YES                | NO                |
-| run on Browser                    | YES                | YES               |
-| run on WebWorkers                 | YES                | NO                |
-| run on Node.js                    | YES                | NO                |
-| run on node-webkit                | YES                | NO                |
-| UNICODE Surrogate Pairs           | YES                | NO                |
-| [ADVANCED_OPTIMIZATIONS][]        | YES                | NO                |
-| Encode and Decode Speed           | Quickly            | Slowly            |
-| [USER_DEFINED_TYPE](#user_defined_type)   | YES                | NO                |
+| [MessagePack spec][]              | 2013 Spec          | 2010 Spec         |
+| FIX_INT                           | ✅                 | ✅               |
+| INT8                              | ✅                 | ✅               |
+| INT16                             | ✅                 | ✅               |
+| INT32                             | ✅                 | ✅               |
+| INT64                             | ✅                | ✅               |
+| FIX_UINT                          | ✅                | ✅               |
+| UINT8                             | ✅                | ✅               |
+| UINT16                            | ✅                | ✅               |
+| UINT32                            | ✅                | ✅               |
+| UINT64                            | ✅                | ✅               |
+| nil (as Null)                     | ✅                | ✅               |
+| Boolean                           | ✅                | ✅               |
+| Infinity                          | ✅                | ✅               |
+| FIX_MAP                           | ✅                | ✅               |
+| MAP32                             | ✅                | ✅               |
+| MAP64                             | ✅                | ✅               |
+| FIX_ARRAY                         | ✅                | ✅               |
+| ARRAY32                           | ✅                | ✅               |
+| ARRAY64                           | ✅                | ✅               |
+| FIX_STR                           | ✅                | ✅               |
+| STR8                              | ✅                |                  |
+| STR16                             | ✅                | ✅               |
+| STR32                             | ✅                | ✅               |
+| BIN8 (as Uint8Array)              | ✅                |                  |
+| BIN16 (as Uint8Array)             | ✅                |                  |
+| BIN32 (as Uint8Array)             | ✅                |                  |
+| FIX_EXT                           | ✅                |                  |
+| EXT8                              | ✅                |                   |
+| EXT16                             | ✅                |                   |
+| EXT32                             | ✅                |                   |
+| run on Browser                    | ✅                | ✅               |
+| run on WebWorkers                 | ✅                |                   |
+| run on Node.js                    | ✅                |                   |
+| run on NW.js                      | ✅                |                   |
+| UNICODE Surrogate Pairs           | ✅                |                   |
+| [ADVANCED_OPTIMIZATIONS][]        | ✅                |                   |
+| Encode and Decode speed           | 😃                | 😧                |
+| [USER_DEFINED_TYPE](#user_defined_type)   | ✅                |                  |
 
 
 [MessagePack]: http://msgpack.org/
