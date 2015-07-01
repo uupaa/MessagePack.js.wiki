@@ -1,5 +1,4 @@
 
-
 |                                   | [MessagePack.js][]        | [msgpack.js][]    |
 |-----------------------------------|---------------------------|-------------------|
 | undefined (as nil)                | ✅                         | ✅                 |
@@ -48,4 +47,8 @@
 | + EXT8                            | ✅  (USER_EXT_TYPE)        |                   |
 | + EXT16                           | ✅  (USER_EXT_TYPE)        |                   |
 | + EXT32                           | ✅  (USER_EXT_TYPE)        |                   |
+
+
+[MessagePack.js]: ./Home
+[msgpack.js]: https://github.com/uupaa/msgpack.js
 
