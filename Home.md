@@ -42,7 +42,7 @@ It implements the following functions.
 | UNICODE Surrogate Pairs           | ✅                |                   |
 | [ADVANCED_OPTIMIZATIONS][]        | ✅                |                   |
 | Encode and Decode speed           | 😃                | 😧                |
-| [USER_DEFINED_TYPE](#user_defined_type)   | ✅                |                  |
+| [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)  | ✅                |                  |
 
 
 [MessagePack]: http://msgpack.org/
