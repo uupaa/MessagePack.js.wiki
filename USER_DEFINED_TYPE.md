@@ -1,10 +1,9 @@
-ユーザ定義型(USER_DEFINED_TYPE)は、ユーザが独自に定義した型/クラスを、
-MessagePack#encode と MessagePack#decode で変換できるようにする仕組みです。
+ユーザ定義型(USER_DEFINED_TYPE)は、ユーザが独自に定義した型/クラスを、 MessagePack で変換できるようにする仕組みです。
 
+------
 
-## USER_DEFINED_TYPE
-
-MessagePack#encode の [options.pack](./USER_DEFINED_TYPE) と MessagePack#decode の [options.unpack](./USER_DEFINED_TYPE) に関数を指定することで、ユーザが独自に定義した型やクラスをエンコード/デコードできます。  
+MessagePack#encode の [options.pack](./EncodeOption#USER_DEFINED_TYPE) と
+MessagePack#decode の [options.unpack](./DecodeOption#USER_DEFINED_TYPE) に関数を指定することで、ユーザが独自に定義した型やクラスをエンコード/デコードできます。
 
 MessagePack が元々サポートしている型(Native support types)と、ユーザ定義型(USER_DEFINED_TYPE)を併用すると、以下のように多様な型をサポートできます。
 
@@ -32,12 +31,9 @@ MessagePack が元々サポートしている型(Native support types)と、ユ�
 
 
 
+## How to use USER_DEFINED_TYPE
 
-
-
-
-
-この機能を使うためには、以下の手順に従い toJSON, pack, unpack 関数をあなたの定義したクラスに実装してください。
+USER_DEFINED_TYPE を使うには、以下の手順に従い toJSON, pack, unpack 関数をあなたの定義したクラスに実装してください。
 
 例として Foo クラスに toJSON, pack, unpack を追加してみましょう。
 
@@ -104,3 +100,4 @@ MessagePack が元々サポートしている型(Native support types)と、ユ�
     ```js
     global.Foo = Foo;
     ```
+
