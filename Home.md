@@ -59,11 +59,11 @@ MessagePack.js is [MessagePack][] implementation.
 | [MessagePack Spec][]              | 2013               | 2010              |
 | run on Browser                    | ✅                  | ✅                 |
 | run on WebWorkers                 | ✅                  |                   |
-| run on Node.js                    | ✅                  |                   |
+| run on Node.js / io.js            | ✅                  |                   |
 | run on NW.js                      | ✅                  |                   |
 | UNICODE Surrogate Pairs           | ✅                  |                   |
 | [ADVANCED_OPTIMIZATIONS][]        | ✅                  |                   |
-| Encode and Decode speed           | 😃                 | 😧                |
+| Closure Compiler<br />Encode and Decode speed           | 😃                 | 😧                |
 | [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)  | ✅                |                  |
 
 
