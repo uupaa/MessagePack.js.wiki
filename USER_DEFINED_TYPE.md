@@ -14,15 +14,17 @@ USER_DEFINED_TYPE を使うには、以下の手順に従い toJSON, pack, unpac
 
 例として Foo クラスに toJSON, pack, unpack を追加してみましょう。
 
-```js
-    function Foo(a,   // @arg UINT8 = 0
-                 b) { // @arg UINT8 = 0
-        this._a = a || 0;
-        this._b = b || 0;
-    }
-```
+1. define Foo class
 
-1. Foo#toJSON 関数を実装してください
+    ```js
+        function Foo(a,   // @arg UINT8 = 0
+                     b) { // @arg UINT8 = 0
+            this._a = a || 0;
+            this._b = b || 0;
+        }
+    ```
+
+2. implement Foo#toJSON function
 
     ```js
     // Foo.toJSON では Foo インスタンスの内容を
@@ -35,7 +37,7 @@ USER_DEFINED_TYPE を使うには、以下の手順に従い toJSON, pack, unpac
     };
     ```
 
-2. Foo.pack 関数を実装してください。  
+3. implement Foo.pack function  
    Foo.pack 関数で source で受け取った Foo クラスのインスタンスをバイナリデータに変換します。
 
     ```js
@@ -53,7 +55,7 @@ USER_DEFINED_TYPE を使うには、以下の手順に従い toJSON, pack, unpac
     };
     ```
 
-3. Foo.unpack 関数を実装してください。  
+4. implement Foo.unpack function  
    Foo.unpack 関数はバイナリデータから、Foo クラスのインスタンスを復元し返してください。
 
     ```js
@@ -72,7 +74,8 @@ USER_DEFINED_TYPE を使うには、以下の手順に従い toJSON, pack, unpac
     };
     ```
 
-4. toJSON, pack, unpack 関数を実装した Foo クラスを global 名前空間に export してください
+5. export to global  
+   toJSON, pack, unpack 関数を実装した Foo クラスを global 名前空間に export してください
 
     ```js
     window.Foo = Foo;
