@@ -4,7 +4,7 @@
 
 [MessagePack.encode(source:Any, options = {}):Uint8Array](./MessagePack#messagepackencode) には以下のオプションを指定できます。
 
-| Keyword:Type = default        |                    |
+| Keywords                      |                    |
 |-------------------------------|--------------------|
 | askey:Boolean = false         | 条件付きでObjectの変換処理を高速化します |
 | ascii:Boolean = false         | 条件付きでStringの変換処理を高速化します |
@@ -39,7 +39,7 @@
 
 [MessagePack.decode(source:Uint8Array, options = {}):Any](./MessagePack#messagepackdecode) には以下のオプションを指定できます。
 
-| keyword                          |                    |
+| Keywords                         |                    |
 |----------------------------------|--------------------|
 | options.unpack:Function = null   | USER_DEFINED_TYPE で使用する関数を指定します |
 | options.askey:Boolean = false    | 条件付きでObjectの復元処理を高速化します |
