@@ -57,14 +57,19 @@ MessagePack.js is [MessagePack][] implementation.
 |                                   | [MessagePack.js][] | [msgpack.js][]    |
 |-----------------------------------|--------------------| ------------------|
 | [MessagePack Spec][]              | 2013-04-21         | 2010              |
-| Browser                           | ✅                  | ✅                 |
-| WebWorkers                        | ✅                  |                   |
-| Node.js / io.js                   | ✅                  |                   |
-| NW.js                             | ✅                  |                   |
 | UNICODE Surrogate Pairs           | ✅                  |                   |
 | Closure Compiler<br />[ADVANCED_OPTIMIZATIONS][]        | ✅                  |                   |
 | Encode and Decode speed           | 😃                 | 😧                |
 | [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)  | ✅                |                  |
+
+## SupportEnvironments
+
+|                                   | [MessagePack.js][] | [msgpack.js][]    |
+|-----------------------------------|--------------------| ------------------|
+| Browser                           | ✅                  | ✅                 |
+| WebWorkers                        | ✅                  |                   |
+| Node.js / io.js                   | ✅                  |                   |
+| NW.js                             | ✅                  |                   |
 
 
 [MessagePack]: http://msgpack.org/
@@ -72,5 +77,6 @@ MessagePack.js is [MessagePack][] implementation.
 [MessagePack spec]: https://github.com/msgpack/msgpack/blob/master/spec.md
 [msgpack.js]: https://github.com/uupaa/msgpack.js
 [ADVANCED_OPTIMIZATIONS]: https://developers.google.com/closure/compiler/docs/compilation_levels
+
 
 
