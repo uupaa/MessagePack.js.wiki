@@ -11,7 +11,7 @@
 | buffer:Uint8Array = null      | 内部で使用するバッファサイズを指定します |
 | pack:Function = null          | USER_DEFINED_TYPE で使用する関数を指定します |
 
-## エンコードを高速化するオプション
+## Speed up
 
 - askey は FIX_MAP, MAP16, MAP32 型に作用する最適化オプションです
     - MAP の key を FIX_STR としてエンコードします
@@ -27,7 +27,7 @@
     - 内部バッファが不足すると自動拡張が行われますが、このオプションを使うことで予め十分な大きさを確保できます
     - デフォルトは 1024 * 4 です。 `new Uint8Array(1024 * 4)`
 
-### 独自型を使用可能にするオプション
+### USER_DEFINED_TYPE
 
 - pack は、ユーザが定義した型をサポートするための仕組みです。
     - [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)を参照してください。
@@ -46,7 +46,7 @@
 | options.ascii:Boolean = false    | 条件付きでStringの復元処理を高速化します |
 | options.copy:Boolean = false     | 内部バッファのコピーを行います |
 
-## デコードを高速化するオプション
+## Speed up
 
 - askey は FIX_MAP, MAP16, MAP32 型に作用する最適化オプションです
     - エンコード時に askey = true を指定した場合は、デコード時も askey = true を指定してください。
@@ -58,7 +58,7 @@
     - Uint8Array の実体のコピーを作成する(新たに malloc する)場合に true にします。
     - false を指定すると、コピーを作成せず、new Uint8Array(source.subaraay(...)) により作成されたビューを返します。
 
-### 独自型を使用可能にするオプション
+### USER_DEFINED_TYPE
 
 - unpack は、ユーザが定義した型をサポートするための仕組みです。
     - [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)を参照してください。
