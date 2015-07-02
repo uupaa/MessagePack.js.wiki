@@ -70,6 +70,7 @@ MessagePack.js is [MessagePack][] implementation.
 | WebWorkers                        | ✅                  |                   |
 | Node.js / io.js                   | ✅                  |                   |
 | NW.js                             | ✅                  |                   |
+| Travis-CI                         | ✅                  |                   |
 
 
 [MessagePack]: http://msgpack.org/
