@@ -1,6 +1,6 @@
 このエントリでは、MessagePack.encode, MessagePack.decode に指定可能なオプションについて説明します。
 
-## EncodeOptions
+# EncodeOptions
 
 [MessagePack.encode(source:Any, options = {}):Uint8Array](./MessagePack#messagepackencode) には以下のオプションを指定できます。
 
@@ -11,7 +11,7 @@
 | buffer:Uint8Array = null      | 内部で使用するバッファサイズを指定します |
 | pack:Function = null          | USER_DEFINED_TYPE で使用する関数を指定します |
 
-### エンコードを高速化するオプション
+## エンコードを高速化するオプション
 
 - askey は FIX_MAP, MAP16, MAP32 型に作用する最適化オプションです
     - MAP の key を FIX_STR としてエンコードします
@@ -33,7 +33,9 @@
     - [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)を参照してください。
 
 
-## DecodeOptions
+<hr />
+
+# DecodeOptions
 
 [MessagePack.decode(source:Uint8Array, options = {}):Any](./MessagePack#messagepackdecode) には以下のオプションを指定できます。
 
@@ -44,7 +46,7 @@
 | options.ascii:Boolean = false    | 条件付きでStringの復元処理を高速化します |
 | options.copy:Boolean = false     | 内部バッファのコピーを行います |
 
-### デコードを高速化するオプション
+## デコードを高速化するオプション
 
 - askey は FIX_MAP, MAP16, MAP32 型に作用する最適化オプションです
     - エンコード時に askey = true を指定した場合は、デコード時も askey = true を指定してください。
