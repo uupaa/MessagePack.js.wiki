@@ -8,34 +8,34 @@ MessagePack.js is [MessagePack][] implementation.
 | null (as nil)                     | ✅                         | ✅                 |
 | Boolean                           | ✅                         | ✅                 |
 | Number                            | ✅                         | ✅                 |
-| + FIX_INT                         | ✅                         | ✅                 |
-| + INT8                            | ✅                         | ✅                 |
-| + INT16                           | ✅                         | ✅                 |
-| + INT32                           | ✅                         | ✅                 |
-| + INT64                           | ✅                         | ✅                 |
-| + FIX_UINT                        | ✅                         | ✅                 |
-| + UINT8                           | ✅                         | ✅                 |
-| + UINT16                          | ✅                         | ✅                 |
-| + UINT32                          | ✅                         | ✅                 |
-| + UINT64                          | ✅                         | ✅                 |
-| + Infinity                        | ✅                         | ✅                 |
+| ├ FIX_INT                        | ✅                         | ✅                 |
+| ├ INT8                           | ✅                         | ✅                 |
+| ├ INT16                          | ✅                         | ✅                 |
+| ├ INT32                          | ✅                         | ✅                 |
+| ├ INT64                          | ✅                         | ✅                 |
+| ├ FIX_UINT                       | ✅                         | ✅                 |
+| ├ UINT8                          | ✅                         | ✅                 |
+| ├ UINT16                         | ✅                         | ✅                 |
+| ├ UINT32                         | ✅                         | ✅                 |
+| ├ UINT64                         | ✅                         | ✅                 |
+| └ Infinity                       | ✅                         | ✅                 |
 | String                            | ✅                         | ✅                 |
-| + FIX_STR                         | ✅                         | ✅                 |
-| + STR8                            | ✅                         |                   |
-| + STR16                           | ✅                         | ✅                 |
-| + STR32                           | ✅                         | ✅                 |
+| ├ FIX_STR                        | ✅                         | ✅                 |
+| ├ STR8                           | ✅                         |                   |
+| ├ STR16                          | ✅                         | ✅                 |
+| └ STR32                          | ✅                         | ✅                 |
 | Array                             | ✅                         | ✅                 |
-| + FIX_ARRAY                       | ✅                         | ✅                 |
-| + ARRAY32                         | ✅                         | ✅                 |
-| + ARRAY64                         | ✅                         | ✅                 |
+| ├ FIX_ARRAY                      | ✅                         | ✅                 |
+| ├ ARRAY32                        | ✅                         | ✅                 |
+| └ ARRAY64                        | ✅                         | ✅                 |
 | Object                            | ✅                         | ✅                 |
-| + FIX_MAP                         | ✅                         | ✅                 |
-| + MAP32                           | ✅                         | ✅                 |
-| + MAP64                           | ✅                         | ✅                 |
+| ├ FIX_MAP                        | ✅                         | ✅                 |
+| ├ MAP32                          | ✅                         | ✅                 |
+| └ MAP64                          | ✅                         | ✅                 |
 | Uint8Array                        | ✅                         |                   |
-| + BIN8                            | ✅                         |                   |
-| + BIN16                           | ✅                         |                   |
-| + BIN32                           | ✅                         |                   |
+| ├ BIN8                           | ✅                         |                   |
+| ├ BIN16                          | ✅                         |                   |
+| └ BIN32                          | ✅                         |                   |
 | Uint16Array                       | ✅  (USER_EXT_TYPE)        |                   |
 | Uint32Array                       | ✅  (USER_EXT_TYPE)        |                   |
 | Int8Array                         | ✅  (USER_EXT_TYPE)        |                   |
@@ -46,10 +46,10 @@ MessagePack.js is [MessagePack][] implementation.
 | ArrayBuffer                       | ✅  (USER_EXT_TYPE)        |                   |
 | Date                              | ✅  (USER_EXT_TYPE)        |                   |
 | Other type                        | ✅                         |                   |
-| + FIX_EXT                         | ✅  (USER_EXT_TYPE)        |                   |
-| + EXT8                            | ✅  (USER_EXT_TYPE)        |                   |
-| + EXT16                           | ✅  (USER_EXT_TYPE)        |                   |
-| + EXT32                           | ✅  (USER_EXT_TYPE)        |                   |
+| ├ FIX_EXT                        | ✅  (USER_EXT_TYPE)        |                   |
+| ├ EXT8                           | ✅  (USER_EXT_TYPE)        |                   |
+| ├ EXT16                          | ✅  (USER_EXT_TYPE)        |                   |
+| └ EXT32                          | ✅  (USER_EXT_TYPE)        |                   |
 
 
 ## SupportFunctions
@@ -72,4 +72,5 @@ MessagePack.js is [MessagePack][] implementation.
 [MessagePack spec]: https://github.com/msgpack/msgpack/blob/master/spec.md
 [msgpack.js]: https://github.com/uupaa/msgpack.js
 [ADVANCED_OPTIMIZATIONS]: https://developers.google.com/closure/compiler/docs/compilation_levels
+
 
