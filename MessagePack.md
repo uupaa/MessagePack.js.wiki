@@ -33,12 +33,12 @@ function MessagePack_encode(source,    // @arg Any - null, undefined, Boolean, N
 
 options に指定可能な値は以下の通りです。詳細は [EncodeOptions](./EncodeOptions#encodeoptions) を参照してください。
 
-| keyword                       |                    |
+| Keywords                      |                    |
 |-------------------------------|--------------------|
-| options.askey:Boolean = false | 条件付きでObjectの変換処理を高速化します |
-| options.ascii:Boolean = false | 条件付きでStringの変換処理を高速化します |
-| options.buffer:Uint8Array = null | 内部で使用するバッファを指定します |
-| options.pack:Function = null | USER_DEFINED_TYPE で使用する関数を指定します |
+| askey:Boolean = false         | 条件付きでObjectの変換処理を高速化します |
+| ascii:Boolean = false         | 条件付きでStringの変換処理を高速化します |
+| buffer:Uint8Array = null      | 内部で使用するバッファを指定します |
+| pack:Function = null          | USER_DEFINED_TYPE で使用する関数を指定します |
 
 
 ```js
@@ -67,12 +67,12 @@ function MessagePack_decode(source,    // @arg Uint8Array - MessagePacked data
 
 options に指定可能な値は以下の通りです。詳細は [EncodeOptions](./EncodeOptions#decodeoptions) を参照してください。
 
-| keyword                       |                    |
+| Keywords                      |                    |
 |-------------------------------|--------------------|
-| options.unpack:Function = null | USER_DEFINED_TYPE で使用する関数を指定します |
-| options.askey:Boolean = false | 条件付きでObjectの復元処理を高速化します |
-| options.ascii:Boolean = false | 条件付きでStringの復元処理を高速化します |
-| options.buffer:Uint8Array = null | 内部で使用するバッファを指定します |
+| unpack:Function = null        | USER_DEFINED_TYPE で使用する関数を指定します |
+| askey:Boolean = false         | 条件付きでObjectの復元処理を高速化します |
+| ascii:Boolean = false         | 条件付きでStringの復元処理を高速化します |
+| copy:Boolean = false          | 内部バッファのコピーを行います |
 
 
 
