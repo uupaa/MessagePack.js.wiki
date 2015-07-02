@@ -98,6 +98,6 @@ USER_DEFINED_TYPE を使うには、以下の手順に従い toJSON, pack, unpac
 4. toJSON, pack, unpack 関数を実装した Foo クラスを global 名前空間に export してください
 
     ```js
-    global.Foo = Foo;
+    window.Foo = Foo;
     ```
 
