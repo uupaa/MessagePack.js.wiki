@@ -21,7 +21,7 @@ var MessagePack = {
 MessagePack.encode(...) は、source を受け取り MessagePack でエンコードした新しい Unit8Array を返します。
 
 ```js
-function MessagePack_encode(source,    // @arg Any
+function MessagePack_encode(source,    // @arg Any - null, undefined, Boolean, Number, String, Array, Object, Uint8Array
                             options) { // @arg Object = {} - { pack, askey, ascii, buffer }
                                        // @options.pack Function = MessagePack.pack - TYPE_EXT encode function.
                                        // @options.askey Boolean = false - Map key encode to FIX_STR ASCII.
@@ -31,16 +31,14 @@ function MessagePack_encode(source,    // @arg Any
 }
 ```
 
-- source には、null, undefined, Boolean, Number, String, Array, Object, Uint8Array 型の値を指定可能です
-- オブジェクトや配列のネストが512を超えると、循環参照エラーが発生します
-- options に指定可能な値は以下の通りです。詳細は [EncodeOptions](./EncodeOptions#encodeoptions) を参照してください
+options に指定可能な値は以下の通りです。詳細は [EncodeOptions](./EncodeOptions#encodeoptions) を参照してください。
 
-    | keyword                       |                    |
-    |-------------------------------|--------------------|
-    | options.askey:Boolean = false | 条件付きでObjectの変換処理を高速化します |
-    | options.ascii:Boolean = false | 条件付きでStringの変換処理を高速化します |
-    | options.buffer:Uint8Array = null | 内部で使用するバッファを指定します |
-    | options.pack:Function = null | USER_DEFINED_TYPE で使用する関数を指定します |
+| keyword                       |                    |
+|-------------------------------|--------------------|
+| options.askey:Boolean = false | 条件付きでObjectの変換処理を高速化します |
+| options.ascii:Boolean = false | 条件付きでStringの変換処理を高速化します |
+| options.buffer:Uint8Array = null | 内部で使用するバッファを指定します |
+| options.pack:Function = null | USER_DEFINED_TYPE で使用する関数を指定します |
 
 
 ```js
@@ -49,13 +47,15 @@ var packed = MessagePack.encode("Hello world"); // Uint8Array [171, 72, 101, 108
 console.log( MessagePack.decode(packed) ); // "Hello world"
 ```
 
+オブジェクトや配列のネストが512を超えると、循環参照エラーが発生します。
+
 
 ### MessagePack.decode
 
 MessagePack.decode(...) は MessagePack バイナリをデコードし元のオブジェクトを復元します。
 
 ```js
-function MessagePack_decode(source,    // @arg Uint8Array - source
+function MessagePack_decode(source,    // @arg Uint8Array - MessagePacked data
                             options) { // @arg Object = {} - { unpack, askey, ascii, copy }
                                        // @options.unpack Function = MessagePack.unpack - TYPE_EXT decode function.
                                        // @options.askey Boolean = false - Map key decode to FIX_STR ASCII.
@@ -65,14 +65,14 @@ function MessagePack_decode(source,    // @arg Uint8Array - source
 }
 ```
 
-- source には MessagePack.encode の戻り値を指定します。
-- options に指定可能な値は以下の通りです。詳細は [EncodeOptions](./EncodeOptions#decodeoptions) を参照してください
+options に指定可能な値は以下の通りです。詳細は [EncodeOptions](./EncodeOptions#decodeoptions) を参照してください。
 
-    | keyword                       |                    |
-    |-------------------------------|--------------------|
-    | options.unpack:Function = null | USER_DEFINED_TYPE で使用する関数を指定します |
-    | options.askey:Boolean = false | 条件付きでObjectの復元処理を高速化します |
-    | options.ascii:Boolean = false | 条件付きでStringの復元処理を高速化します |
-    | options.buffer:Uint8Array = null | 内部で使用するバッファを指定します |
+| keyword                       |                    |
+|-------------------------------|--------------------|
+| options.unpack:Function = null | USER_DEFINED_TYPE で使用する関数を指定します |
+| options.askey:Boolean = false | 条件付きでObjectの復元処理を高速化します |
+| options.ascii:Boolean = false | 条件付きでStringの復元処理を高速化します |
+| options.buffer:Uint8Array = null | 内部で使用するバッファを指定します |
+
 
 
