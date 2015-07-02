@@ -1,4 +1,4 @@
-MessagePack.js unit test contains a benchmark.
+Unit test contains a MessagePack vs JSON benchmark.
 
 The following image is the `$ npm t` or `$ npm run browser` command result.
 
