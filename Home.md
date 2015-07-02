@@ -56,7 +56,7 @@ MessagePack.js is [MessagePack][] implementation.
 
 |                                   | [MessagePack.js][] | [msgpack.js][]    |
 |-----------------------------------|--------------------| ------------------|
-| [MessagePack Spec][]              | 2013               | 2010              |
+| [MessagePack Spec][]              | 2013-04-21         | 2010              |
 | run on Browser                    | ✅                  | ✅                 |
 | run on WebWorkers                 | ✅                  |                   |
 | run on Node.js / io.js            | ✅                  |                   |
