@@ -62,8 +62,8 @@ MessagePack.js is [MessagePack][] implementation.
 | run on Node.js / io.js            | ✅                  |                   |
 | run on NW.js                      | ✅                  |                   |
 | UNICODE Surrogate Pairs           | ✅                  |                   |
-| [ADVANCED_OPTIMIZATIONS][]        | ✅                  |                   |
-| Closure Compiler<br />Encode and Decode speed           | 😃                 | 😧                |
+| Closure Compiler<br />[ADVANCED_OPTIMIZATIONS][]        | ✅                  |                   |
+| Encode and Decode speed           | 😃                 | 😧                |
 | [USER_DEFINED_TYPE](./USER_DEFINED_TYPE)  | ✅                |                  |
 
 
