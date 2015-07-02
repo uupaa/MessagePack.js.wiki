@@ -4,7 +4,7 @@
 MessagePack#encode の [options.pack](./EncodeOption#USER_DEFINED_TYPE) と
 MessagePack#decode の [options.unpack](./DecodeOption#USER_DEFINED_TYPE) に関数を指定することで、ユーザが独自に定義した型やクラスをエンコード/デコードできます。
 
-[サポート可能な型の一覧](./#supporttypes) を参照してください。
+[サポート可能な型の一覧](./#supporttypes) も参照してください。
 
 
 
