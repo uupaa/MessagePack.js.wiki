@@ -1,8 +1,8 @@
 ユーザ定義型(USER_DEFINED_TYPE)は、ユーザが独自に定義した型/クラスを、 MessagePack で変換できるようにする仕組みです。
 
 
-MessagePack#encode の [options.pack](./EncodeOption#USER_DEFINED_TYPE) と
-MessagePack#decode の [options.unpack](./DecodeOption#USER_DEFINED_TYPE) に関数を指定することで、ユーザが独自に定義した型やクラスをエンコード/デコードできます。
+MessagePack#encode の [options.pack](./EncodeOptions#encodeoptions) と
+MessagePack#decode の [options.unpack](./DecodeOptions#decodeoptions) に関数を指定することで、ユーザが独自に定義した型やクラスをエンコード/デコードできます。
 
 [サポート可能な型の一覧](./#supporttypes) も参照してください。
 
